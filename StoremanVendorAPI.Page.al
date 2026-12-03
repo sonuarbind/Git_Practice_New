@@ -13,6 +13,8 @@ page 60009 "Storeman Vendor API"
     EntitySetName = 'storemanVendors';
     SourceTable = Vendor;
     ODataKeyFields = SystemId;
+Arbind kumar
+Hi how are?
 
 
     layout
